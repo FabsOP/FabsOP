@@ -8,8 +8,8 @@ now i build ai.
 **build.**  
 apps. websites. saas. automations. genai films.
 
-**projects.**
-ai for perinatal mental health. [kozani](https://www.kozani.co.za/)
+**projects.**  
+ai for perinatal mental health. [kozani](https://www.kozani.co.za/)  
 llms that think in swarms. [hiveai](https://github.com/FabsOP/HiveAI)  
 simulations where order emerges from chaos. [herdingsim](https://github.com/FabsOP/HerdingSim)  
 rock, paper, scissors, lizard, spock. with opencv. [rpsls](https://github.com/FabsOP/OpenCV-Rock-Paper-Scissors-Lizard-Spock)  
